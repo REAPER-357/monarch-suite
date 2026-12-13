@@ -1,20 +1,28 @@
-# Dependencies
-node_modules/
-
-# Build outputs & web targets
-dist/
-build/
-
-# Android / Capacitor native build & local properties
-android/app/build/
-android/.gradle/
-android/local.properties
-android/.idea/
-
-# OS generated files & temporary editor lock/backup files
+# Operating system files
 .DS_Store
 Thumbs.db
-*.log
-.*#
+*.swp
+*.bak
 *~
-.#*
+
+# Dependencies, logs and root build output
+node_modules/
+/dist/
+/build/
+*.log
+
+# Android project (recreated by npm run android:add)
+/android/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Secrets and signing keys
+.env
+.env.*
+*.jks
+*.keystore
+
+# Never ignore www/ or www/css/app.css. The PWA needs them.
